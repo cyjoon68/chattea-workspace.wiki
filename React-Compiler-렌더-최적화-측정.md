@@ -14,8 +14,3 @@
 컴포넌트 렌더 **30회 → 1회**.
 
 주요 원인은 부모 상태 변경 시 메시지 행 전체 재렌더. `React.memo` 경계 + Compiler 메모이제이션으로 실제 props 변경이 있는 행만 커밋되게 했습니다.
-
-## 측정 화면
-
-- 채팅 화면: `docs/screenshots/chat-room.png` ([repo](https://github.com/cyjoon68/chattea-workspace/tree/develop/docs/screenshots))
-- 프로바이더 초기화 계측: [`provider-init-metrics.ts`](https://github.com/ChatTeaDot/chattea-fe/blob/develop/apps/chattea-mobile/src/providers/utils/provider-init-metrics.ts)를 쓰는 `apollo-provider.tsx` 등에서 초기화 비용도 함께 계측

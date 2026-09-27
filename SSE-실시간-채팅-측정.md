@@ -12,9 +12,3 @@
 ## 측정 결과
 
 폴링 요청 **분당 20회 → 0회**. 실시간 수신은 SSE push로 유지.
-
-## 측정 화면
-
-- 채팅 화면: `docs/screenshots/chat-room.png`, `rooms.png` ([repo](https://github.com/cyjoon68/chattea-workspace/tree/develop/docs/screenshots))
-- 서버 SSE+리플레이: [`chat.controller.ts`](https://github.com/ChatTeaDot/chattea-be/blob/develop/src/modules/chat/chat.controller.ts)
-- 클라이언트 EventSource 폴리필(RN에 EventSource 없어 XHR 기반 직접 구현): [`event-source.ts`](https://github.com/ChatTeaDot/chattea-fe/blob/develop/apps/chattea-mobile/src/features/chat/utils/event-source.ts)
